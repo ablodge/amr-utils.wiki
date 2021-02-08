@@ -9,9 +9,6 @@ amrs = reader.load(amr_file, remove_wiki=True)
 ```
 You can also load AMRs from a directory of AMR files.
 ```
-from amr_utils.amr_readers import AMR_Reader
-
-reader = AMR_Reader()
 amrs = reader.load_from_dir(amr_dir, remove_wiki=True)
 ```
 
@@ -111,8 +108,6 @@ Different AMR formats also use different conventions for the unique id for each 
 By default, `AMR_Reader` uses the LDC/ISI style of node ids. Any alignments are automatically converted to this format for data consistency. If you wish to use a different format node ids, you can change the parameter `style` in `AMR_Reader`, which supports options 'jamr', 'isi', or 'letters'.
 
 ```
-from amr_utils.amr_readers import AMR_Reader
-
 reader = AMR_Reader(style='letters')
 ```
 
