@@ -15,7 +15,7 @@ reader = AMR_Reader()
 amrs = reader.load_from_dir(amr_dir, remove_wiki=True)
 ```
 
-All AMR formats require AMRs to be separated by a blank space.
+All AMR formats require AMRs to be separated by a blank line.
 ## Basic Input Format
 
 Basic formats are best for using simple, hand-written AMRs. For example, if you wish to use our AMR Visualizer script on an example AMR, you can save data like the following to a text file. AMR strings may be on a single line `(c/chase-01 :ARG0 (d/dog) :ARG1 (c2/cat))` or on multiple lines.
