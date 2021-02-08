@@ -79,7 +79,10 @@ LDC releases AMR alignments using a metadata tag of the form:
 ```
 ## JAMR
 JAMR uses two alignment formats. The first uses a metadata tag of the following form:
-```# ::alignments 0-1|0.0 1-2|0 2-3|0.1+0.1.0```
+```
+# ::alignments 0-1|0.0 1-2|0 2-3|0.1+0.1.0
+```
+
 Additionally, JAMR stores alignments in its tab-separated metadata format:
 ```
 # ::id 1
@@ -95,7 +98,9 @@ Above, the final column indicates the token range of the alignment.
 
 ## ISI
 ISI indicates alignments inline in the AMR graph string using the following format.
-```(c/chase-01~e.1 :ARG0~e.1 (d/dog~e.0) :ARG1~e.1 (c2/cat~e.2))```
+```
+(c/chase-01~e.1 :ARG0~e.1 (d/dog~e.0) :ARG1~e.1 (c2/cat~e.2))
+```
 Above `~e.x` is an alignment to the xth token.
 
 # Node Ids
