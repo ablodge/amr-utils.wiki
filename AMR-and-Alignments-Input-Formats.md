@@ -41,7 +41,7 @@ Simple metadata:
 ```
 
 
-JAMR-style tab-seperated metdata:
+JAMR-style tab-separated metdata:
 ```
 # ::id 1
 # ::tok Dogs chase cats .
