@@ -6,4 +6,4 @@ For AMR `amr`, the most useful fields are
 - `amr.edges`: a list of triples of the form `(source id, relation, target id)`, e.g., `[('1', ':ARG0', '1.1'), ('1', ':ARG1', '1.2')]`
 
 
-The design philosophy of this class centers around keeping things simple. For a more versatile AMR class, you may look at the (PENMAN library)[https://github.com/goodmami/penman].
+The design philosophy of this class centers around keeping things simple. For a more versatile AMR class, you may look at the (PENMAN library)[https://github.com/goodmami/penman] .
