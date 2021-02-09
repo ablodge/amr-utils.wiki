@@ -45,12 +45,12 @@ JAMR-style graph metdata:
 ```
 # ::id 1
 # ::tok Dogs chase cats .
-# ::node	c	chase-01
-# ::node	d	dog
-# ::node	c2	cat
-# ::root	c	chase-01
-# ::edge	chase-01	ARG0	dog	c	d
-# ::edge	chase-01	ARG1	cat	c	c2
+# ::node	1	chase-01
+# ::node	1.1	dog
+# ::node	1.2	cat
+# ::root	1	chase-01
+# ::edge	chase-01	ARG0	dog	1	1.1
+# ::edge	chase-01	ARG1	cat	1	1.2
 (c/chase-01 :ARG0 (d/dog)
 	:ARG1 (c2/cat))
 ```
