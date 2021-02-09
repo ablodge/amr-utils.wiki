@@ -1,1 +1,1 @@
-This is an amr-utils wiki
+This is an AMR Utils wiki.
