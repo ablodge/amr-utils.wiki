@@ -54,7 +54,7 @@ JAMR-style graph metdata:
 (c/chase-01 :ARG0 (d/dog)
 	:ARG1 (c2/cat))
 ```
-When reading AMRs with graph metadata, `AMR_Reader` infers node ids, edges, etc. from the graph metadata instead of the graph string. Above, in a given row, data is tab separated. The matadata entries include `# ::node    [node id]    [concept label]`, `# ::root    [node id]    [concept label]`, and `# ::edge    [source label]    [relation]    [target label]    [source id]    [target id]`. This JAMR format can also be extended with alignment token ranges, shown in the next section.
+When reading AMRs with graph metadata, `AMR_Reader` infers node ids from the graph metadata. Above, in a given row, data is tab separated. The matadata entries include `# ::node    [node id]    [concept label]`, `# ::root    [node id]    [concept label]`, and `# ::edge    [source label]    [relation]    [target label]    [source id]    [target id]`. This JAMR format can also be extended with alignment token ranges, shown in the next section.
 
 
 ### Supported metadata types
