@@ -58,7 +58,7 @@ Above, in a given row, data is tab separated. The matadata entries include `# ::
 
 
 ### Supported metadata types
-The metadata fromat supports matadata tags of the form `# ::label ...` where `label` may be `id`, `snt`, `tok`, `alignmants`, `node`, `edge`, `root`, etc. If `label` is unrecognized it will be stored in the AMR object as an attribute `amr.label`.  
+The metadata fromat supports matadata tags of the form `# ::label ...` where `label` may be `id`, `snt`, `tok`, `alignmants`, `node`, `edge`, `root`, etc. If `label` is unrecognized it will be stored in the AMR object as `amr.metadata['label']`.  
 
 
 
