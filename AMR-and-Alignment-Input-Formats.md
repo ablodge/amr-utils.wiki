@@ -31,7 +31,8 @@ Simple AMR strings with sentence only:
 ```
 
 ## Metadata Input Format
-Most AMR datasets store AMRs with some metadata information using a `# ::metadata` tag for each metadata item.
+Most AMR datasets store AMRs with some metadata information using a `# ::label` tag for each metadata item.
+
 Simple metadata:
 ```
 # ::id 1
@@ -39,7 +40,6 @@ Simple metadata:
 (c/chase-01 :ARG0 (d/dog)
 	:ARG1 (c2/cat))
 ```
-
 
 JAMR-style graph metdata:
 ```
@@ -59,7 +59,6 @@ When reading AMRs with graph metadata, `AMR_Reader` infers node ids from the gra
 
 ### Supported metadata types
 The metadata fromat supports matadata tags of the form `# ::label ...` where `label` may be `id`, `snt`, `tok`, `alignmants`, `node`, `edge`, `root`, etc. If `label` is unrecognized it will be stored in the AMR object as `amr.metadata['label']`.  
-
 
 
 # Alignments
