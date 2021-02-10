@@ -39,7 +39,7 @@ You can easily `HTML_AMR.style(amrs)` yourself to get a string of the HTML forma
 
 ## AMR Diff
 
-AMR Diff is a tool for comparing two files of AMRs. It outputs an HTML file of pairs of AMRs displayed together with differences highlighted and a smatch scores displayed at the bottom. We use the code from [SMATCH](https://github.com/snowblink14/smatch) to align AMR nodes in order and calculate scores. The tool is extremely useful for doing error analysis of an AMR parser, allowing users to see exactly where errors in the smatch score come from. The display includes highlighted differences and mouse-over description text explanation of the error.
+AMR Diff is a tool for comparing two files of AMRs. The tool uses AMR-to-AMR alignment from [smatch](https://github.com/snowblink14/smatch) to find the differences between pairs of AMRs which contribute to a lower smatch score. AMR Diff is useful for detailed error analysis of AMR parsers. The display includes highlighted node or edge mismatches and mouse-over description text for explaining each error.
 
 ![amr diff example](https://github.com/ablodge/amr-utils/blob/master/amr_diff_ex.PNG)
 ### Instructions
