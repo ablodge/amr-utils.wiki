@@ -2,10 +2,10 @@ This page describes the AMR visualization tools in AMR-utils:
 - Convert AMR graphs to Latex for paper writing (uses tikz library)
 - Display AMR strings as HTML with optional display customization for tokens, nodes, and edges  
     - Compare two files of AMRs to find differences (for parser error analysis)
-    - Display AMR alignments for easy redanility
+    - Display AMR alignments for easy readability
 
 ## Latex
-Amr-utils allows you to read AMRs from a text file and output them as latex diagrams, such as the following.
+AMR-utils allows you to read AMRs from a text file and output them as latex diagrams, such as the following.
 ![latex example](https://github.com/ablodge/amr-utils/blob/master/latex_ex.PNG)
 
 ### Colors
