@@ -1,4 +1,4 @@
-This page describes the libraries AMR visualization tools to:
+This page describes the AMR visualization tools in AMR-utils:
 - Convert AMR graphs to Latex for paper writing (uses tikz library)
 - Display AMR strings as HTML with optional display customization for tokens, nodes, and edges  
     - Compare two files of AMRs to find differences (for parser error analysis)
