@@ -1,4 +1,4 @@
-We find it useful to use JSON to represent AMR alignments. The package includes tools for converting AMR alignments from and to JSON like the following.
+I find it useful to use JSON to represent AMR alignments. The package includes tools for converting AMR alignments from and to JSON like the following.
 ```
 {'amr1':
     [{'type':'isi', 'tokens':[0], 'nodes':['1.1'], 'edges':[]},
